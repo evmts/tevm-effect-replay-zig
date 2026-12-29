@@ -1,0 +1,7 @@
+.{
+    .name = .tevm_replay,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0x678d9c93df5f9b18,
+    .paths = .{ "build.zig", "build.zig.zon", "src", "tests", "LICENSE", "LICENSE.guillotine", "LICENSE.tevm-effect", "README.md", "CHANGELOG.md" },
+}

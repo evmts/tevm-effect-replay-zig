@@ -1,0 +1,5 @@
+.zig-cache/
+zig-out/
+zig-pkg/
+tests/node_modules/
+/tests/.ref/
