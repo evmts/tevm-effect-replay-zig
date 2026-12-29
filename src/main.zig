@@ -21,7 +21,7 @@ pub fn main(init: std.process.Init) !u8 {
     const time = decimal(args[3]) orelse return usage();
     const rules = replay.rulesAt(profile, chain, time);
     var buffer: [1024]u8 = undefined;
-    var out = std.Io.File.stdout().writer(init.io, &buffer);
+    var out = std.Io.File.stdout().writerStreaming(init.io, &buffer);
     // A JSON number would lose precision in JavaScript above 2^53 - 1.
     var id: [20]u8 = undefined;
     try std.json.Stringify.value(.{
